@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Collaborative Canvas</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- Username Modal -->
+    <div id="usernameModal" class="modal">
+        <div class="modal-content">
+            <h2>🎨 Welcome to Collaborative Canvas</h2>
+            <p>Enter your name to start drawing:</p>
+            <input type="text" id="usernameInput" placeholder="Your name" maxlength="20" autofocus>
+            <button id="joinBtn" class="join-btn">Join Canvas</button>
+        </div>
+    </div>
+    
+    <div class="container">
+        <!-- Toolbar -->
+        <div class="toolbar">
+            <div class="toolbar-section">
+                <h2>🎨 Collaborative Canvas</h2>
+            </div>
+            
+            <div class="toolbar-section tools">
+                <button id="brushTool" class="tool-btn active" title="Brush (B)">
+                    🖌️ <span>Brush</span>
+                </button>
+                <button id="eraserTool" class="tool-btn" title="Eraser (E)">
+                    🧹 <span>Eraser</span>
+                </button>
+            </div>
+            
+            <div class="toolbar-section color-section">
+                <label>Color:</label>
+                <div class="color-palette" id="colorPalette"></div>
+                <input type="color" id="colorPicker" value="#000000" title="Custom color">
+            </div>
+            
+            <div class="toolbar-section stroke-section">
+                <label for="strokeWidth">Stroke:</label>
+                <div class="stroke-preview" id="strokePreview"></div>
+                <input type="range" id="strokeWidth" min="1" max="20" value="5">
+                <span id="strokeWidthValue">5px</span>
+            </div>
+            
+            <div class="toolbar-section actions">
+                <button id="clearBtn" class="action-btn" title="Clear canvas (Delete)">🗑️ Clear</button>
+                <button id="undoBtn" class="action-btn" title="Undo (Ctrl+Z)">↶ Undo</button>
+                <button id="redoBtn" class="action-btn" title="Redo (Ctrl+Y)">↷ Redo</button>
+                <button id="saveBtn" class="action-btn" title="Save image (Ctrl+S)">💾 Save</button>
+            </div>
+        </div>
+        
+        <!-- Main content area -->
+        <div class="main-content">
+            <!-- Canvas container -->
+            <div class="canvas-container">
+                <canvas id="mainCanvas"></canvas>
+                <canvas id="cursorCanvas"></canvas>
+            </div>
+            
+            <!-- User list sidebar -->
+            <div class="sidebar">
+                <h3>
+                    <span class="connection-status" id="connectionStatus"></span>
+                    Active Users
+                    <span class="user-count" id="userCount">0</span>
+                </h3>
+                <div id="userList"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Socket.io client library -->
+    <script src="/socket.io/socket.io.js"></script>
+    <!-- Shared constants -->
+    <script src="/shared/constants.js"></script>
+    <!-- Application modules -->
+    <script src="/src/canvas.js"></script>
+    <script src="/src/websocket.js"></script>
+    <script src="/src/tools.js"></script>
+    <script src="/src/ui.js"></script>
+    <script src="/src/performance.js"></script>
+    <script src="/src/main.js"></script>
+</body>
+</html>
