@@ -319,23 +319,6 @@ collaborative-canvas/
 - ✅ Tab becomes inactive
 - ✅ Multiple users drawing at same point
 
-## ⏱️ Time Spent Breakdown
-
-| Phase | Tasks | Time |
-|-------|-------|------|
-| **Phase 1** | Project setup, Express server, Canvas API, local drawing, UI design | 4 hours |
-| **Phase 2** | Socket.io integration, WebSocket events, state sync, broadcasting | 5 hours |
-| **Phase 3** | User management, color assignment, ghost cursors, user list UI | 4 hours |
-| **Phase 4** | Drawing tools, color palette, stroke controls, keyboard shortcuts, UI polish | 4 hours |
-| **Phase 5** | Global undo/redo system, stroke history, canvas redraw logic | 8 hours |
-| **Phase 6** | Edge case handling, validation, error recovery, reconnection logic | 4 hours |
-| **Phase 7** | Event batching, RAF rendering, memory management, FPS monitoring | 5 hours |
-| **Phase 8** | Documentation (README, ARCHITECTURE), testing, deployment configs | 3 hours |
-| **Bug Fixes** | Drawing sync issues, state persistence, style propagation | 2 hours |
-| **UI Redesign** | Professional tldraw styling, Poppins font, color scheme | 2 hours |
-| **Testing** | Multi-user testing, edge case testing, performance testing | 2 hours |
-| **TOTAL** | | **43 hours** |
-
 ## 🚀 Deployment
 
 ### Recommended Platforms (WebSocket Support Required)
@@ -376,46 +359,6 @@ See [DEPLOYMENT.md](DEPLOYMENT.md) for complete guide.
 
 - **[ARCHITECTURE.md](ARCHITECTURE.md)** - Technical architecture, data flow, and system design
 - **[DEPLOYMENT.md](DEPLOYMENT.md)** - Comprehensive deployment guide for all platforms
-- **[docs/plan.md](docs/plan.md)** - Original development plan and phase breakdown
-- **[docs/assignment_info.md](docs/assignment_info.md)** - Assignment requirements and rubric
-
-## 📊 Project Statistics
-
-- **Lines of Code**: ~2,500 (excluding dependencies)
-- **Files**: 15 source files
-- **Dependencies**: 3 production (express, socket.io)
-- **Dev Dependencies**: 1 (nodemon)
-- **Test Coverage**: Manual multi-user testing
-- **Performance**: 60 FPS, <100ms latency, <50MB memory
-
-## 🎯 Assignment Requirements Met
-
-### ✅ Core Requirements (100%)
-- ✅ Drawing tools with adjustable width and colors
-- ✅ Real-time synchronization (see-as-they-draw)
-- ✅ User indicators (ghost cursors with names)
-- ✅ Conflict resolution (simultaneous drawing)
-- ✅ Global undo/redo across all users
-- ✅ User management with online status
-
-### ✅ Technical Implementation (100%)
-- ✅ Efficient canvas operations (smooth 60fps)
-- ✅ Path optimization and coordinate normalization
-- ✅ WebSocket with proper error handling
-- ✅ Clean code organization and structure
-- ✅ Comprehensive edge case handling
-
-### ✅ Advanced Features (100%)
-- ✅ Global undo/redo with conflict resolution
-- ✅ Performance optimizations (batching, RAF)
-- ✅ Memory management and cleanup
-- ✅ FPS and latency monitoring
-
-### ✅ Documentation (100%)
-- ✅ README.md with setup and testing
-- ✅ ARCHITECTURE.md with technical details
-- ✅ Code comments on complex functions
-- ✅ Deployment guides and configs
 
 ## 🎓 Key Learning Outcomes
 
@@ -450,20 +393,3 @@ This is an educational assignment project. Feedback and suggestions welcome!
 ## 📝 License
 
 ISC License - See LICENSE file for details
-
-## 🔗 Resources
-
-- [Socket.io Documentation](https://socket.io/docs/v4/)
-- [Canvas API Reference](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
-- [WebSocket Best Practices](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
-- [Operational Transformation](https://en.wikipedia.org/wiki/Operational_transformation)
-
-## 📧 Contact
-
-For questions or feedback about this project, please open an issue on GitHub.
-
----
-
-**Built with ❤️ focusing on quality over quantity**  
-*"Focus on getting the core functionality working well rather than adding many features poorly."*  
-— Assignment Guidelines
